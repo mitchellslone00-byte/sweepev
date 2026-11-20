@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import fs from "node:fs";
 import path from "node:path";
-import { sites } from "@/lib/sites";
+import { sites, hasVerifiedStates } from "@/lib/sites";
 import type { Site } from "@/lib/sites";
 import { siteConfig } from "@/lib/site-config";
 import { ogMeta } from "@/lib/seo";
@@ -34,9 +34,15 @@ export function generateStaticParams() {
 
 function availableSites(state: StateInfo) {
   // A site is available unless it lists this state as restricted, and we don't
-  // recommend sites that are winding down operations.
+  // recommend sites that are winding down operations. Sites whose eligibility
+  // we have not verified are left out entirely rather than assumed available,
+  // so a missing list never reads as a recommendation.
   return sites.filter(
-    (s) => !s.shutdownNotice && !s.comingSoon && !(s.restrictedStates ?? []).includes(state.name)
+    (s) =>
+      !s.shutdownNotice &&
+      !s.comingSoon &&
+      hasVerifiedStates(s) &&
+      !s.restrictedStates!.includes(state.name)
   );
 }
 

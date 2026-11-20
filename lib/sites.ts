@@ -34,6 +34,13 @@ export type Site = {
   updatedAt?: string;
   /** Short path for where to redeem the promo code, shown in the offer box, e.g. "Get Coins → Redeem Code". */
   promoCodeHow?: string;
+  /**
+   * States where the site does not operate. Undefined means we have not been
+   * able to verify the list, which is not the same as "restricted nowhere":
+   * such a site is left off state availability listings rather than assumed
+   * available. An empty array is a positive finding, i.e. we read the terms
+   * and they named no states.
+   */
   restrictedStates?: string[];
   /**
    * Sites we have positively confirmed still serve states that ban the standard
@@ -127,6 +134,15 @@ export type Site = {
 };
 
 export const sites: Site[] = sitesData as Site[];
+
+/**
+ * True when we have actually read this site's state eligibility, so it can be
+ * placed on a per-state page. Sites without the data are not claimed to be
+ * available anywhere.
+ */
+export function hasVerifiedStates(site: Site): boolean {
+  return Array.isArray(site.restrictedStates);
+}
 
 /**
  * True once a closing site's final day has passed.
