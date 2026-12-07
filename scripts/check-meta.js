@@ -64,6 +64,21 @@ for (const s of [...sites, ...ripSites]) {
     problems.push([s.slug, 0, "hand-written", "{year} token in " + field + ", which is never resolved"]);
   }
 
+  // Body markers (<<section:...>>, <<guide>>, the image tags) are replaced
+  // only when they stand alone as their own paragraph. One missing blank
+  // line and the marker reaches the page as literal text, which a grep for
+  // << in the rendered HTML cannot see, because the brackets come back
+  // escaped. That is exactly how <<section:Getting paid>> once shipped to a
+  // reader, so this checks the data, where the brackets are still real.
+  const BLANK = String.fromCharCode(10) + String.fromCharCode(10);
+  const edge = (s.strategy && s.strategy.edge) || "";
+  for (const para of edge.split(BLANK)) {
+    const marks = para.match(/<<[^>]+>>/g);
+    if (marks && para.trim() !== marks[0]) {
+      problems.push([s.slug, 0, "hand-written", "marker " + marks[0] + " is not its own paragraph"]);
+    }
+  }
+
   const hook = title.replace(/^[^:]+:\s*/, "");
   titleCounts.set(hook, (titleCounts.get(hook) ?? 0) + 1);
 
