@@ -24,13 +24,21 @@ const sites = JSON.parse(fs.readFileSync("data/sites.json", "utf8"));
 // budget. They were overflowing unnoticed while this script only read sites.json.
 const ripSites = JSON.parse(fs.readFileSync("data/rip-sites.json", "utf8"));
 
+// lib/sites.ts substitutes the current year for a `{year}` token in titles,
+// headings and descriptions, so this script has to resolve it the same way.
+// The token is six characters and a year is four: measuring the token would
+// report every title two characters longer than it actually renders, and the
+// year check below would never see a year at all.
+const YEAR = String(new Date().getFullYear());
+const resolveYear = (v) => (typeof v === "string" ? v.split("{year}").join(YEAR) : v);
+
 const problems = [];
 const titleCounts = new Map();
 
 for (const s of [...sites, ...ripSites]) {
   // ---- title ----
   const titleCustom = Boolean(s.seoTitle || s.reviewTitle);
-  const title = s.seoTitle ?? s.reviewTitle ?? `${s.name} Review, Bonus, Promo Code & Payouts`;
+  const title = resolveYear(s.seoTitle ?? s.reviewTitle ?? `${s.name} Review, Bonus, Promo Code & Payouts`);
   const rendered = title.length + TITLE_SUFFIX;
   if (rendered > TITLE_LIMIT) {
     problems.push([s.slug, rendered, titleCustom ? "hand-written" : "generated", "title too long"]);
@@ -38,12 +46,30 @@ for (const s of [...sites, ...ripSites]) {
   if (!/20\d\d/.test(title)) {
     problems.push([s.slug, rendered, titleCustom ? "hand-written" : "generated", "title has no year"]);
   }
+  // lib/sites.ts resolves the token in seoTitle, reviewTitle and
+  // metaDescription only. Anywhere else it reaches the page as literal
+  // "{year}" text, so fail loudly rather than ship braces to a reader.
+  const RESOLVED_FIELDS = new Set(["seoTitle", "reviewTitle", "metaDescription"]);
+  const leaked = [];
+  (function walk(node, path) {
+    if (typeof node === "string") {
+      if (node.includes("{year}") && !RESOLVED_FIELDS.has(path[0])) leaked.push(path.join("."));
+      return;
+    }
+    if (node && typeof node === "object") {
+      for (const [k, v] of Object.entries(node)) walk(v, [...path, k]);
+    }
+  })(s, []);
+  for (const field of leaked) {
+    problems.push([s.slug, 0, "hand-written", "{year} token in " + field + ", which is never resolved"]);
+  }
+
   const hook = title.replace(/^[^:]+:\s*/, "");
   titleCounts.set(hook, (titleCounts.get(hook) ?? 0) + 1);
 
   // ---- description ----
   const descCustom = Boolean(s.metaDescription);
-  const desc = s.metaDescription ?? `${s.name} review: ${s.tagline} ${s.bonus}.`;
+  const desc = resolveYear(s.metaDescription ?? `${s.name} review: ${s.tagline} ${s.bonus}.`);
   if (desc.length > DESC_LIMIT) {
     problems.push([s.slug, desc.length, descCustom ? "hand-written" : "generated", "description too long"]);
   } else if (desc.length < DESC_SOFT_MIN) {

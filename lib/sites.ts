@@ -133,7 +133,35 @@ export type Site = {
   };
 };
 
-export const sites: Site[] = sitesData as Site[];
+/**
+ * The current year, substituted for any `{year}` token in a site title,
+ * heading or description as this module loads.
+ *
+ * Titles in this niche carry the year and check-meta requires one, but a year
+ * typed into data/sites.json goes stale on 1 January while the compare, state
+ * and home routes compute theirs from the clock and roll over by themselves.
+ * Left as literals, 46 reviews would have read "2026" beside comparisons
+ * reading "2027": stale on the pages that matter most, at the exact point in
+ * the year when freshness counts for most here.
+ *
+ * Pages are statically generated, so this is fixed at build time. A deploy in
+ * the new year is what rolls it over, the same as every other route.
+ *
+ * Dated facts ("closed in October 2026", "shut down in September 2026") are
+ * written as literal years on purpose and are deliberately left alone.
+ */
+const YEAR = String(new Date().getFullYear());
+
+function withYear(value: string | undefined): string | undefined {
+  return value === undefined ? undefined : value.split("{year}").join(YEAR);
+}
+
+export const sites: Site[] = (sitesData as Site[]).map((s) => ({
+  ...s,
+  seoTitle: withYear(s.seoTitle),
+  reviewTitle: withYear(s.reviewTitle),
+  metaDescription: withYear(s.metaDescription),
+}));
 
 /**
  * True when we have actually read this site's state eligibility, so it can be

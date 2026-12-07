@@ -115,8 +115,10 @@ export default async function SitePage(
 
   return (
     <article className="container-x py-8 md:py-14 max-w-3xl">
-      {/* No Review schema until the site opens and we can actually test it. */}
-      {!site.comingSoon && (
+      {/* No Review schema until the site opens and we can actually test it, and
+          none once it has closed: a star rating in search results for a dead
+          site is a recommendation we are no longer making. */}
+      {!site.comingSoon && !site.shutdownNotice && (
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewLd) }}
@@ -168,7 +170,7 @@ export default async function SitePage(
           <span>Last updated: {modifiedDisplay}</span>
         </div>
         <div className="mt-3 flex flex-wrap gap-2 text-xs sm:text-sm">
-          {!site.comingSoon && (
+          {!site.comingSoon && !site.shutdownNotice && (
             <span className="rounded-full bg-panel border border-border px-3 py-1">
               Rating: <span className="text-accent2">{site.rating.toFixed(1)} / 5</span>
             </span>
@@ -177,7 +179,7 @@ export default async function SitePage(
         </div>
       </header>
 
-      {!site.comingSoon && (
+      {!site.comingSoon && !site.shutdownNotice && (
       <div className="mt-6 rounded-2xl border-2 border-accent/60 bg-gradient-to-b from-accent/[0.12] to-accent/[0.03] p-5 sm:p-6">
         <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-accent">
           <span aria-hidden className="text-base">🎁</span>
@@ -675,6 +677,7 @@ export default async function SitePage(
         </div>
       </section>
 
+      {!site.comingSoon && !site.shutdownNotice && (
       <section className="mt-10 text-center">
         <AffiliateLink
           slug={site.slug}
@@ -685,6 +688,7 @@ export default async function SitePage(
           Claim {site.name} bonus
         </AffiliateLink>
       </section>
+      )}
     </article>
   );
 }
