@@ -251,7 +251,7 @@ export default function CrownCoinsIndianaPage() {
         <div className="mt-4">
           <AffiliateLink
             slug="crown-coins"
-            name="CrownCoinsCasino"
+            name="Crown Coins"
             source="indiana_crown_coins"
             className="inline-block rounded-lg bg-accent px-6 py-3 font-semibold text-bg hover:opacity-90"
           >
