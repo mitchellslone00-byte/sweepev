@@ -152,16 +152,62 @@ export type Site = {
  */
 const YEAR = String(new Date().getFullYear());
 
-function withYear(value: string | undefined): string | undefined {
-  return value === undefined ? undefined : value.split("{year}").join(YEAR);
+/**
+ * A site's own blocked-state list, written into its FAQ answers.
+ *
+ * Those answers used to enumerate the states as prose, duplicating
+ * restrictedStates by hand. Adding Oklahoma and Indiana to the data left 31
+ * of them stale, each still naming the old set inside FAQPage structured
+ * data, so a search result could have told a reader in Oklahoma that a site
+ * served them. Prose that restates data drifts from it; a token cannot.
+ *
+ * {availableCount} is 50 minus the block list, which is the convention the
+ * existing copy already used when it said things like "the other 36 states".
+ */
+function formatStates(items: string[]): string {
+  if (items.length === 0) return "";
+  if (items.length === 1) return items[0];
+  return items.slice(0, -1).join(", ") + " and " + items[items.length - 1];
 }
 
-export const sites: Site[] = (sitesData as Site[]).map((s) => ({
-  ...s,
-  seoTitle: withYear(s.seoTitle),
-  reviewTitle: withYear(s.reviewTitle),
-  metaDescription: withYear(s.metaDescription),
-}));
+function withStates(value: string, site: Site): string {
+  if (!value.includes("{")) return value;
+  const blocked = site.restrictedStates ?? [];
+  return value
+    .split("{restrictedStates}").join(formatStates(blocked))
+    .split("{restrictedCount}").join(String(blocked.length))
+    .split("{availableCount}").join(String(50 - blocked.length));
+}
+/**
+ * Resolve every token in every string of an entry.
+ *
+ * This started as three named fields, then grew to FAQ answers, then to
+ * strategy.edge, and each time something was still carrying a stale list:
+ * cons, the available line, a FAQ further down. Naming the fields was the
+ * bug. A deep walk cannot forget one.
+ *
+ * Only literal tokens are touched, so dated facts written as plain years
+ * ("closed in October 2026") are untouched by design.
+ */
+function resolveTokens<T>(node: T, site: Site): T {
+  if (typeof node === "string") {
+    const blocked = site.restrictedStates ?? [];
+    return node
+      .split("{year}").join(YEAR)
+      .split("{restrictedStates}").join(formatStates(blocked))
+      .split("{restrictedCount}").join(String(blocked.length))
+      .split("{availableCount}").join(String(50 - blocked.length)) as unknown as T;
+  }
+  if (Array.isArray(node)) return node.map((v) => resolveTokens(v, site)) as unknown as T;
+  if (node && typeof node === "object") {
+    const out: Record<string, unknown> = {};
+    for (const [k, v] of Object.entries(node)) out[k] = resolveTokens(v, site);
+    return out as T;
+  }
+  return node;
+}
+
+export const sites: Site[] = (sitesData as Site[]).map((s) => resolveTokens(s, s));
 
 /**
  * True when we have actually read this site's state eligibility, so it can be

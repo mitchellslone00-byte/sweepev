@@ -30,6 +30,70 @@ const ripSites = JSON.parse(fs.readFileSync("data/rip-sites.json", "utf8"));
 // report every title two characters longer than it actually renders, and the
 // year check below would never see a year at all.
 const YEAR = String(new Date().getFullYear());
+const STATE_NAMES = JSON.parse(fs.readFileSync("data/states.json", "utf8"))
+  .map((x) => x.name || x);
+const DIGIT_CHARS = "0123456789";
+
+// Resolve the state tokens the way lib/sites.ts does, then check that no
+// copy restates the block list or its size and disagrees with the data.
+// Adding Oklahoma and Indiana left 31 FAQ answers, 18 review bodies, several
+// cons lines and one availability line naming the old set - inside FAQPage
+// structured data in the FAQ case, so a search result could have told a
+// reader in Oklahoma that a site served them. Prose that restates data
+// drifts from it, and nothing was watching.
+function stateStrings(site) {
+  const out = [];
+  (function walk(node, path) {
+    if (typeof node === "string") { out.push({ path: path.join("."), text: node }); return; }
+    if (Array.isArray(node)) { node.forEach((v, i) => walk(v, [...path, String(i)])); return; }
+    if (node && typeof node === "object") {
+      for (const [k, v] of Object.entries(node)) if (k !== "restrictedStates") walk(v, [...path, k]);
+    }
+  })(site, []);
+  return out;
+}
+
+function resolveStates(text, blocked) {
+  const list = blocked.length <= 1
+    ? (blocked[0] || "")
+    : blocked.slice(0, -1).join(", ") + " and " + blocked[blocked.length - 1];
+  return text
+    .split("{restrictedStates}").join(list)
+    .split("{restrictedCount}").join(String(blocked.length))
+    .split("{availableCount}").join(String(50 - blocked.length));
+}
+
+function stateProblems(site) {
+  const found = [];
+  const blocked = site.restrictedStates;
+  if (!Array.isArray(blocked)) return found;
+  const open = 50 - blocked.length;
+  for (const { path, text } of stateStrings(site)) {
+    const resolved = resolveStates(text, blocked);
+    const named = STATE_NAMES.filter((st) => resolved.includes(st));
+    if (named.length >= 4 && blocked.some((st) => !resolved.includes(st))) {
+      found.push(path + " names states but omits " + blocked.filter((st) => !resolved.includes(st)).join(", "));
+    }
+    for (const suffix of [" US states", " states"]) {
+      let i = resolved.indexOf(suffix);
+      while (i !== -1) {
+        let j = i;
+        while (j > 0 && DIGIT_CHARS.includes(resolved[j - 1])) j--;
+        if (j < i) {
+          const n = Number(resolved.slice(j, i));
+          const lead = resolved.slice(Math.max(0, j - 12), j);
+          const stillTrue = lead.includes("more than") && n < open;
+          if (n !== blocked.length && n !== open && !stillTrue) {
+            found.push(path + " says " + n + " states; blocked=" + blocked.length + " open=" + open);
+          }
+        }
+        i = resolved.indexOf(suffix, i + 1);
+      }
+    }
+  }
+  return found;
+}
+
 const resolveYear = (v) => (typeof v === "string" ? v.split("{year}").join(YEAR) : v);
 
 const problems = [];
@@ -71,6 +135,9 @@ for (const s of [...sites, ...ripSites]) {
   // escaped. That is exactly how <<section:Getting paid>> once shipped to a
   // reader, so this checks the data, where the brackets are still real.
   const BLANK = String.fromCharCode(10) + String.fromCharCode(10);
+  for (const msg of stateProblems(s)) {
+    problems.push([s.slug, 0, "hand-written", msg]);
+  }
   const edge = (s.strategy && s.strategy.edge) || "";
   for (const para of edge.split(BLANK)) {
     const marks = para.match(/<<[^>]+>>/g);
