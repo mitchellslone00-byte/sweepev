@@ -1,16 +1,9 @@
 import Link from "next/link";
-import type { Site } from "@/lib/sites";
+import { tierOf, type Site, type Tier } from "@/lib/sites";
 import { AffiliateLink } from "@/components/AffiliateLink";
 
-type Tier = "S" | "A" | "B" | "C";
-
-function tierFor(rank: number, override?: Tier): Tier {
-  if (override) return override;
-  if (rank <= 5) return "S";
-  if (rank <= 10) return "A";
-  if (rank <= 14) return "B";
-  return "C";
-}
+// The tier ladder lives in lib/sites.ts. `rank` below is the position shown
+// in the list being rendered, and it must not be used to derive a tier.
 
 function logoUrl(homepageUrl: string): string {
   try {
@@ -54,7 +47,7 @@ function Stars({ value }: { value: number }) {
 }
 
 export function SiteCard({ site, rank }: { site: Site; rank: number }) {
-  const tier = tierFor(rank, site.tier);
+  const tier = tierOf(site);
   const closing = !!site.shutdownNotice;
 
   return (

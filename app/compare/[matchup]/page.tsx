@@ -5,7 +5,8 @@ import { siteConfig } from "@/lib/site-config";
 import { ogMeta } from "@/lib/seo";
 import type { Site } from "@/lib/sites";
 import { AffiliateLink } from "@/components/AffiliateLink";
-import { matchups, matchupBySlug, tierOf, rankOfSite } from "@/lib/comparisons";
+import { matchups, matchupBySlug } from "@/lib/comparisons";
+import { tierOf } from "@/lib/sites";
 
 export const dynamicParams = false;
 
@@ -57,8 +58,8 @@ export default async function ComparePage(
 
   const { a, b } = m;
   const year = new Date().getFullYear();
-  const aTier = tierOf(a, rankOfSite(a.slug));
-  const bTier = tierOf(b, rankOfSite(b.slug));
+  const aTier = tierOf(a);
+  const bTier = tierOf(b);
 
   const ratingWin = a.rating > b.rating ? "a" : b.rating > a.rating ? "b" : "tie";
   const dailyWin =

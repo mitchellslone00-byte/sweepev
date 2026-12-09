@@ -189,6 +189,36 @@ export function hasClosed(site: Site): boolean {
 export const listableSites: Site[] = sites.filter(
   (s) => !hasClosed(s) && !s.comingSoon
 );
+
+/** Ranking tiers, best first. */
+export type Tier = "S" | "A" | "B" | "C";
+
+/**
+ * The tier on a site's badge.
+ *
+ * Derived from the site's place in the canonical ranking, never from its
+ * place in whatever list is being rendered. SiteCard used to take the rank it
+ * was handed for display and derive the tier from that as well, so on a state
+ * page - where the list is filtered to the sites available there - position in
+ * that short list decided the badge. SpeedSweeps showed an A on Tennessee
+ * against a C everywhere else, two tiers out, on a page that recommends sites.
+ *
+ * A second copy of the same ladder also lived in lib/comparisons.ts, kept in
+ * step by hand and reading from a different ranking (all sites, including
+ * closed ones) than the homepage used. It agreed only because every tier
+ * boundary happened to sit above the first closed entry; one closure inside
+ * the top 20 would have split them. Both callers now share this.
+ */
+export function tierOf(site: Site): Tier {
+  if (site.tier) return site.tier;
+  const rank = listableSites.findIndex((s) => s.slug === site.slug) + 1;
+  if (rank < 1) return "C";
+  if (rank <= 5) return "S";
+  if (rank <= 10) return "A";
+  if (rank <= 14) return "B";
+  return "C";
+}
+
 export function getSite(slug: string): Site | undefined {
   return sites.find((s) => s.slug === slug);
 }

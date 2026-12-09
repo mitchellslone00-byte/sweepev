@@ -60,6 +60,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington",
       "West Virginia"
@@ -134,7 +135,7 @@
       "note": null
     },
     "redemptionImage": "/images/pulsz-redemption.jpeg",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Pulsz Review {year}: Day 7 Pays a Full 2 SC",
     "metaDescription": "Pulsz ramps its daily from 0.3 SC to a full 2 SC by day seven, about 5.5 SC a week matured. Gift cards redeem from just 10 SC, not the usual 100."
   },
@@ -331,16 +332,18 @@
     },
     "reviewTitle": "Sweet Sweeps Review {year}: Payouts in Minutes",
     "restrictedStates": [
-      "Washington",
+      "California",
+      "Connecticut",
       "Idaho",
+      "Indiana",
+      "Louisiana",
       "Michigan",
       "Montana",
       "Nevada",
-      "Louisiana",
-      "California",
-      "New York",
       "New Jersey",
-      "Connecticut"
+      "New York",
+      "Oklahoma",
+      "Washington"
     ],
     "faqs": [
       {
@@ -377,7 +380,7 @@
       "min": "60 SC",
       "note": null
     },
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "dailySC": {
       "amount": 0.37,
       "display": "0.37 SC avg",
@@ -445,6 +448,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington",
       "West Virginia"
@@ -512,7 +516,7 @@
       "min": "100 SC",
       "note": "Processing has sped up again after a slow spell"
     },
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "LoneStar Review {year}: 2.5 SC Up Front, 1 SC Daily",
     "metaDescription": "LoneStar gives 2.5 SC up front and 1 SC a day, with gift cards instant from $45. Bank payouts take 3 to 5 days, slower than most sites we rank."
   },
@@ -683,6 +687,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington",
       "West Virginia"
@@ -762,7 +767,7 @@
       "min": "100 SC",
       "note": "Processing has sped up again after a slow spell"
     },
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "metaDescription": "RealPrize gives 2 SC free on signup and about 1 SC a day from logins and free SC drops. The catch is a 100 SC floor and 3 to 5 days to get paid.",
     "seoTitle": "RealPrize Review {year}: 1 SC a Day, Free SC Links",
     "tier": "S"
@@ -830,11 +835,12 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington",
       "West Virginia"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Modo.us Review {year}: Instant Payouts at 50 SC",
     "reviewTitle": "Modo.us Review {year}: Instant Payouts, Fresh VIP",
     "metaDescription": "Modo.us pays out instantly from 50 SC, half the usual floor, and its VIP ladder just reset. Our review of the daily, the live tables and the $210 package.",
@@ -927,19 +933,21 @@
       "min": "20 SC",
       "note": "Near-instant. 20 SC min, 1,000 SC max per redemption; debit carries a 1% fee"
     },
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "restrictedStates": [
       "Arizona",
       "California",
       "Connecticut",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Maryland",
       "Michigan",
       "Montana",
       "Nevada",
       "New Jersey",
-      "New York"
+      "New York",
+      "Oklahoma"
     ],
     "seoTitle": "ReBet Review {year}: Unlock the Hidden 1 SC Daily",
     "faqs": [
@@ -1039,7 +1047,7 @@
       "min": "20 SC",
       "note": "Near-instant. 20 SC min, 1,000 SC max per redemption; debit carries a 1% fee"
     },
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "restrictedStates": [
       "Arizona",
       "California",
@@ -1054,6 +1062,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee"
     ],
     "seoTitle": "Dogg House Review {year}: 1 SC Daily, 40 Live Tables",
@@ -1152,10 +1161,11 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Legendz Review {year}: 200 SC for $100, Any Catch?",
     "dailySC": {
       "amount": 0.1,
@@ -1344,12 +1354,13 @@
       "min": "100 SC",
       "note": null
     },
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "restrictedStates": [
       "California",
       "Connecticut",
       "Delaware",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Michigan",
       "Mississippi",
@@ -1357,6 +1368,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington",
       "West Virginia"
@@ -1430,6 +1442,7 @@
       "Connecticut",
       "Delaware",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Michigan",
       "Mississippi",
@@ -1437,6 +1450,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington",
       "West Virginia"
@@ -1489,7 +1503,7 @@
       "note": "Climbs to 1 SC on a 7-day streak",
       "scales": true
     },
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Global Poker Review {year}: Our Code Adds 20 SC",
     "metaDescription": "Global Poker adds 20 bonus SC with our code, so $10 returns 50 SC. Real-money Hold'em and Omaha, and gift card redemptions start at just 10 SC."
   },
@@ -1547,12 +1561,13 @@
       "min": "100 SC",
       "note": null
     },
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "restrictedStates": [
       "California",
       "Connecticut",
       "Delaware",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Michigan",
       "Mississippi",
@@ -1560,6 +1575,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington",
       "West Virginia"
@@ -1633,10 +1649,12 @@
     "restrictedStates": [
       "California",
       "Idaho",
+      "Indiana",
       "Michigan",
       "Montana",
       "Nevada",
       "New York",
+      "Oklahoma",
       "Washington"
     ],
     "strategy": {
@@ -1674,7 +1692,7 @@
     ],
     "bonusImage": "/images/onyx-games.png",
     "compactImages": true,
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Onyx Odds Review {year}: $50 in Picks for $10",
     "metaDescription": "Onyx Odds turns $10 into $50 of bonus picks and redeems from only $20, the lowest floor we track. Sportsbook and casino under one account."
   },
@@ -1727,14 +1745,16 @@
     },
     "restrictedStates": [
       "Connecticut",
+      "Indiana",
       "Louisiana",
       "Michigan",
       "Montana",
       "Nevada",
       "New Jersey",
+      "Oklahoma",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "dailyBonusImage": "/images/acebet-daily-bonus.png",
     "compactImages": true,
     "redemption": {
@@ -1843,10 +1863,11 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "WOW Vegas Review {year}: Where the Free SC Is",
     "metaDescription": "WOW Vegas pays 30 SC for $10, drops free SC links and spins through its Discord, and runs live dealer tables you can cross-wash through.",
     "faqs": [
@@ -1933,6 +1954,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington",
       "West Virginia"
@@ -1945,7 +1967,7 @@
       "scales": false,
       "tip": "Pulsz Bingo runs a much smaller daily than Pulsz itself, around 0.2 SC a day against a mature Pulsz streak worth roughly 5.5 SC a week."
     },
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Pulsz Bingo Review {year}: Live Bingo for SC",
     "metaDescription": "Pulsz Bingo gives 30 SC for $10 on the same platform as Pulsz, with live bingo rooms, a 1x playthrough and its own separate account and balance.",
     "faqs": [
@@ -2034,10 +2056,11 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Legacy Casino Review {year}: $100 for 115 SC",
     "metaDescription": "Legacy Casino returns 115 SC on a $100 buy with its daily bonus. Washed through French roulette at 1x that clears a profit. Our review of the maths.",
     "faqs": [
@@ -2142,6 +2165,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
@@ -2186,7 +2210,7 @@
     "bonusImage": "/images/coinsback-home.png",
     "dailyBonusImage": "/images/coinsback-feature.png",
     "dailyLadderImage": "/images/coinsback-daily-bonus.png",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "dailySC": {
       "amount": 0.07,
       "display": "0.07 → 10.5 SC",
@@ -2324,10 +2348,11 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "faqs": [
       {
         "q": "Does Golden Hearts have an AMOE?",
@@ -2650,6 +2675,7 @@
       "Connecticut",
       "Delaware",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Maryland",
       "Michigan",
@@ -2657,6 +2683,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
@@ -2725,7 +2752,7 @@
       }
     ],
     "promoCodeHow": "Get Coins → Redeem Code",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Moozi Promo Code FREE10: 15 SC Free ({year})"
   },
   {
@@ -2790,10 +2817,11 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Zula Casino Review {year}: 10 SC Free, Daily Cut",
     "metaDescription": "Zula Casino gives 10 SC free on signup and 30 SC for $10, but cut its daily login from 1 SC to 0.2 SC in October 2026. What that costs you.",
     "faqs": [
@@ -2882,10 +2910,11 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Sportzino Review {year}: A Sportsbook That Pays SC",
     "metaDescription": "Sportzino is a social sportsbook paying Sweeps Coins on parlays and props, with 30 SC for $10 and a login streak worth about 5.35 SC a week.",
     "faqs": [
@@ -2967,10 +2996,11 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Yay Casino Review {year}: 0.71 SC Every Day",
     "metaDescription": "Yay Casino runs slots, jackpots and fish games with 30 SC for $10 and a login streak worth about 5 SC a week. Our review of where the value is.",
     "faqs": [
@@ -3053,9 +3083,10 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "American Luck Review {year}: 3.5 SC a Week Free",
     "metaDescription": "American Luck pays 30 SC for $10 with a login streak worth about 3.5 SC a week, plus slots, jackpots and prize draws on a clean mobile build.",
     "faqs": [
@@ -3210,11 +3241,12 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
     "metaDescription": "Reel Zappy gives 3.5 SC free on signup plus a strong first week, with a low 50 SC cashout. Here is what the daily bonus is really worth after week one.",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Reel Zappy Review {year}: 3.5 SC on Signup"
   },
   {
@@ -3277,10 +3309,11 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Fortune Wins Review {year}: 5 SC a Week, 50 SC Min",
     "metaDescription": "Fortune Wins pays 30 SC for $10, runs a login streak worth about 5 SC a week, and redeems from 50 SC. Note it counts in FC at 100 to 1.",
     "faqs": [
@@ -3372,10 +3405,11 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Luck Party Review {year}: 50 SC Cashout Floor",
     "metaDescription": "Luck Party pays 30 SC for $10, redeems from 50 SC, and drops free SC links through Discord on top of a login streak worth 3.25 SC a week.",
     "faqs": [
@@ -3460,10 +3494,11 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Win Bonanza Review {year}: The Newest Zula Site",
     "metaDescription": "Win Bonanza is the newest Zula sister site, paying 30 SC for $10 with a daily login bonus, free 1 SC Discord links and a 50 SC redemption floor.",
     "faqs": [
@@ -3538,10 +3573,11 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Rolla Review {year}: WOW Vegas Sister, 900+ Slots",
     "metaDescription": "Rolla is WOW Vegas's sister site, with 30 SC for $10, a 900+ slot library, a weekly flash sale and a few free 1 SC Discord links each week.",
     "faqs": [
@@ -3606,6 +3642,7 @@
       "Delaware",
       "Idaho",
       "Illinois",
+      "Indiana",
       "Iowa",
       "Louisiana",
       "Maine",
@@ -3615,6 +3652,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington",
       "West Virginia"
@@ -3689,7 +3727,7 @@
         "sc": 1
       }
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "metaDescription": "Fortune Purple promo codes for {year}, worth 6.5 SC in total, plus instant payouts from 50 SC to PayPal, Chime and Zelle. All codes verified.",
     "seoTitle": "Fortune Purple Promo Codes for {year}: 6.5 SC"
   },
@@ -3727,6 +3765,7 @@
       "California",
       "Connecticut",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Maryland",
       "Michigan",
@@ -3735,10 +3774,11 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Blitzmania Review {year}: 75 SC for $25 at 1x",
     "metaDescription": "Blitzmania pays 75 SC for $25 at a 1x playthrough, redeems instantly to card, and its VIP rewards turn genuinely useful from Silver upward.",
     "faqs": [
@@ -3816,15 +3856,17 @@
       "California",
       "Connecticut",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Michigan",
       "Montana",
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "SpinQuest Review {year}: A Full 1 SC Every Day",
     "metaDescription": "SpinQuest pays a full 1 SC daily and redeems instantly to debit from 50 SC, but its playthrough rules keep shifting. Check the terms first.",
     "faqs": [
@@ -3894,17 +3936,19 @@
       "Connecticut",
       "Delaware",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Michigan",
       "Montana",
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington",
       "West Virginia"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "SpinPals Review {year}: Live Tables, Farmable VIP",
     "metaDescription": "SpinPals pays free daily SC, carries a good live dealer selection for cross-washing, and runs a farmable VIP. There is a $500 daily cashout cap.",
     "faqs": [
@@ -3970,6 +4014,7 @@
       "Delaware",
       "Hawaii",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Maryland",
       "Michigan",
@@ -3980,11 +4025,12 @@
       "New Jersey",
       "New York",
       "North Dakota",
+      "Oklahoma",
       "Vermont",
       "Washington",
       "West Virginia"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "Baba Casino Review {year}: Gift Cards from 50 SC",
     "metaDescription": "Baba Casino pays 60 SC for $20 on a strong mobile build, with a farmable daily streak and gift cards redeemable from just 50 SC.",
     "faqs": [
@@ -4056,11 +4102,12 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington",
       "West Virginia"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "JackpotDaily Review {year}: 30% Bonus Every Day",
     "metaDescription": "JackpotDaily pays 134 SC for $60, stacks a 30% bonus on daily purchases and runs a solid login streak. Watch the per-game playthrough rules.",
     "faqs": [
@@ -4139,6 +4186,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
@@ -4187,7 +4235,7 @@
       "min": "40 SC",
       "note": "Gift cards from 40 SC, ACH and debit from 100 SC"
     },
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "reviewTitle": "Sweepolis Review {year}: Levels, the $40 Cap & Real EV",
     "levelTable": [
       {
@@ -4293,6 +4341,7 @@
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
       "Tennessee",
       "Washington"
     ],
@@ -4357,7 +4406,7 @@
     "bonusImage": "/images/sweepstars-welcome.png",
     "dailyBonusImage": "/images/sweepstars-daily-bonus.png",
     "compactImages": true,
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "metaDescription": "Sweepstars review: 2 SC free on signup, a daily bonus that grows the longer you play, and 2,000+ games. Best value is $45 for 79 SC.",
     "dailySC": {
       "amount": 0.15,
@@ -4407,15 +4456,18 @@
       "Delaware",
       "Hawaii",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Michigan",
       "Montana",
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
+      "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "SpeedSweeps Review {year}: Instant Redeems, 1x",
     "metaDescription": "SpeedSweeps pays 30 SC for $10 with instant redeems and constant sale codes, but its 1x playthrough counts slots only, so cross-washing is out.",
     "faqs": [
@@ -4484,15 +4536,18 @@
       "Delaware",
       "Hawaii",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Michigan",
       "Montana",
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
+      "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "DimeSweeps Review {year}: Sale Codes Worth It?",
     "metaDescription": "DimeSweeps gives 30 SC for $10 and redeems instantly, but the 1x playthrough is slots-only, which closes off the cheap way to clear a balance.",
     "faqs": [
@@ -4561,15 +4616,18 @@
       "Delaware",
       "Hawaii",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Michigan",
       "Montana",
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
+      "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "SweepsRoyal Review {year}: The Slots-Only Catch",
     "metaDescription": "SweepsRoyal pays 30 SC for $10 with instant cashouts and frequent sale codes. Its 1x playthrough applies to slots only, so plan to clear on slots.",
     "faqs": [
@@ -4638,15 +4696,18 @@
       "Delaware",
       "Hawaii",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Michigan",
       "Montana",
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
+      "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "RichSweeps Review {year}: Is the 1x Real?",
     "metaDescription": "RichSweeps gives 30 SC for $10, redeems instantly, and drops sale codes constantly. Note the 1x playthrough counts slot play only.",
     "faqs": [
@@ -4715,15 +4776,18 @@
       "Delaware",
       "Hawaii",
       "Idaho",
+      "Indiana",
       "Louisiana",
       "Michigan",
       "Montana",
       "Nevada",
       "New Jersey",
       "New York",
+      "Oklahoma",
+      "Tennessee",
       "Washington"
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-09",
     "seoTitle": "BangCoins Review {year}: What the 1x Excludes",
     "metaDescription": "BangCoins pays 30 SC for $10 with instant redeems and a large game library. The 1x playthrough is slots-only, so cross-washing will not work here.",
     "faqs": [

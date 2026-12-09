@@ -6,14 +6,8 @@ function tierRank(t?: string): number {
   return t === "S" ? 4 : t === "A" ? 3 : t === "B" ? 2 : t === "C" ? 1 : 0;
 }
 
-/** Derive a tier the same way SiteCard does when there's no override. */
-export function tierOf(site: Site, rank: number): "S" | "A" | "B" | "C" {
-  if (site.tier) return site.tier;
-  if (rank <= 5) return "S";
-  if (rank <= 10) return "A";
-  if (rank <= 14) return "B";
-  return "C";
-}
+// Tier derivation moved to lib/sites.ts, so there is one ladder and one
+// ranking behind it. Import tierOf from there.
 
 /**
  * Curated head-to-head matchups: the comparisons people actually search.
